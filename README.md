@@ -54,7 +54,6 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[RMI vs B+ Tree](https://github.com/mrx12dev/rmi-vs-btree-c11)** | Pure C11 benchmark comparing a two-stage Recursive Model Index against a cache-aligned B+ Tree with an interactive ASCII terminal UI. | C (C11) |
-| **[Data Structures & Algorithms in C](https://github.com/mrx12dev)** | Low-level implementations of Binary Min-Heaps (Floyd's BuildHeap), Custom Hash Table Auth, Huffman Coding, and 8-sort benchmarks (`sortbench.c`). | C |
 | **[School Management System](https://github.com/mrx12dev/school-management)** | Console-based academic record and student administration system built with structured file handling. | C |
 | **[MRX Fireball](https://github.com/mrx12dev/python-fireball-game)** | 2D planetary endless-runner desktop game featuring Rogue mode, checkpoints, golden planets, wormholes, and custom SFX. | Python (`pygame`) |
 | **[DLPU Marketplace](https://github.com/mrx12dev/DLPU-MARKETPLACE)** | Peer-to-peer secondhand campus marketplace with WeChat QR sharing, 4-digit PIN listing management, and admin controls. | HTML5, JavaScript, Supabase, Tailwind CSS |
@@ -66,8 +65,6 @@
 | **[Dalian Metro Tracker](https://github.com/mrx12dev/dalian-metro)** | Mobile-responsive interactive map tracking visited stops along Dalian Metro Lines 1 and 2 with S-shaped chained checkboxes and a random next-stop selector. | JavaScript, HTML5, CSS3, Tailwind CSS |
 | **[CinePulse](https://github.com/mrx12dev/cinepulse-app)** | Sleek movie and TV discovery web application powered by real-time TMDB API data with genre and country filtering. | React, Vite, Tailwind CSS |
 | **[Sorting Algorithm Visualizer](https://github.com/mrx12dev/data-structure-sort)** | Step-by-step visualizer for sorting algorithms with live telemetry, synchronized pseudocode, and Web Audio synthesizer. | JavaScript, HTML5, CSS3, Tailwind CSS |
-| **[Interactive Graph Builder](https://github.com/mrx12dev)** | Dark-mode visual graph editor supporting vertex/edge manipulation, custom edge weights, and directed/undirected modes. | JavaScript, HTML5, CSS3 |
-| **[Mobile Store](https://github.com/mrx12dev)** | Full-stack CRUD e-commerce storefront and inventory manager for mobile devices. | PHP, MySQL, HTML5, CSS3, JavaScript |
 | **[Weather Dashboard](https://github.com/mrx12dev/weather-dashboard)** | Real-time city weather forecasting app with clean metrics and responsive UI cards. | React, Vite, Axios, REST API, CSS |
 | **[Weather Page](https://github.com/mrx12dev/weather-page)** | Lightweight vanilla JavaScript weather forecast page powered by a live weather API. | JavaScript, HTML5, CSS3, API |
 | **[Wallix](https://github.com/mrx12dev/WALLIX)** | Responsive frontend-only wallpaper gallery with category filtering, dynamic rendering, lightbox preview modal, and direct downloads. | JavaScript, HTML5, CSS3 |
