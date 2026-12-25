@@ -88,7 +88,7 @@
 | **[Card Resize](https://github.com/mrx12dev/card-resize)** | Interactive expanding and resizable card UI component. | HTML5, CSS3, JavaScript |
 | **[Error 404 Page](https://github.com/mrx12dev/ERROR-404-PAGE)** | Custom animated 404 error page design. | HTML5, CSS3, JavaScript |
 | [MRX Tasks](https://github.com/mrx12dev/mrx-tasks) | Offline Windows CRUD task manager packaged as a standalone `.exe` | Python, CustomTkinter, PyInstaller |
-| **Aurelia Conservatory** | Botanical glasshouse showcase & timed-entry booking UI with Twilight/Daylight themes and live static price calculator | HTML, CSS, JavaScript, Bootstrap 5.3 |
+| [**Aurelia Conservatory**](https://github.com/mrx12dev/aurelia-conservatory) | Botanical glasshouse showcase & timed-entry booking UI with Twilight/Daylight themes and live static price calculator | HTML, CSS, JavaScript, Bootstrap 5.3 |
 ---
 
 ### 📊 GitHub Stats
