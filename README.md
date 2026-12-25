@@ -87,7 +87,7 @@
 | **[Shoes Card](https://github.com/mrx12dev/shoes-card)** | Styled e-commerce product/shoe card UI component. | HTML5, CSS3 |
 | **[Card Resize](https://github.com/mrx12dev/card-resize)** | Interactive expanding and resizable card UI component. | HTML5, CSS3, JavaScript |
 | **[Error 404 Page](https://github.com/mrx12dev/ERROR-404-PAGE)** | Custom animated 404 error page design. | HTML5, CSS3, JavaScript |
-| [MRX Tasks](https://github.com/mrx12dev/mrx-tasks) | Python, CustomTkinter, PyInstaller | Offline Windows CRUD task manager packaged as a standalone `.exe` |
+| [MRX Tasks](https://github.com/mrx12dev/mrx-tasks) | Offline Windows CRUD task manager packaged as a standalone `.exe` | Python, CustomTkinter, PyInstaller |
 ---
 
 ### 📊 GitHub Stats
