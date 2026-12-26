@@ -90,6 +90,7 @@
 | [MRX Tasks](https://github.com/mrx12dev/mrx-tasks) | Offline Windows CRUD task manager packaged as a standalone `.exe` | Python, CustomTkinter, PyInstaller |
 | [**Aurelia Conservatory**](https://github.com/mrx12dev/aurelia-conservatory) | Botanical glasshouse showcase & timed-entry booking UI with Twilight/Daylight themes and live static price calculator | HTML, CSS, JavaScript, Bootstrap 5.3 |
 | [**projects-slider**](https://github.com/mrx12dev/projects-slider) | Interactive full-screen carousel showcasing featured web projects with live demo and repo links | HTML · CSS · JS | [Live](https://mrx12dev.github.io/projects-slider/) · [Code](https://github.com/mrx12dev/projects-slider) |
+| [**Keyboard Hero 3D**](https://github.com/mrx12dev/keyboard) | 3D mechanical keyboard typing trainer with finger-zone accents and live CPM/streak tracking ([Live](https://mrx12dev.github.io/keyboard/)) | HTML / CSS / JS |
 ---
 
 ### 📊 GitHub Stats
