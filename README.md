@@ -89,6 +89,7 @@
 | **[Error 404 Page](https://github.com/mrx12dev/ERROR-404-PAGE)** | Custom animated 404 error page design. | HTML5, CSS3, JavaScript |
 | [MRX Tasks](https://github.com/mrx12dev/mrx-tasks) | Offline Windows CRUD task manager packaged as a standalone `.exe` | Python, CustomTkinter, PyInstaller |
 | [**Aurelia Conservatory**](https://github.com/mrx12dev/aurelia-conservatory) | Botanical glasshouse showcase & timed-entry booking UI with Twilight/Daylight themes and live static price calculator | HTML, CSS, JavaScript, Bootstrap 5.3 |
+| **projects-slider** | HTML · CSS · JS | Interactive full-screen carousel showcasing featured web projects with live demo and repo links | [Live](https://mrx12dev.github.io/projects-slider/) · [Code](https://github.com/mrx12dev/projects-slider) |
 ---
 
 ### 📊 GitHub Stats
